@@ -31,11 +31,6 @@
 
 (require 'epkg)
 
-(defmacro epkg-with-org-header (header &rest body)
-  (declare (indent defun)
-           (obsolete epkg-add-org-header "Epkg 3.3.3"))
-  `(epkg-add-org-header (progn ,@body) ',header))
-
 (defun epkg-add-org-header (rows header &optional nocount)
   "Prepend HEADER to ROWS if the latter is non-nil.
 Usage:
