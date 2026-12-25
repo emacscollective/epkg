@@ -38,6 +38,7 @@ Usage:
 #+name: addheader
 #+header: :var header=\"\" :var rows=\"\"
 #+begin_src elisp :hlines yes :results none
+  (require \\='epkg-org)
   (epkg-add-org-header rows header)
 #+end_src
 
